@@ -1,4 +1,5 @@
 //routes for Yellow Bus in North Cotabato 
+
 const routesData={
     "mlang-kidapawan":{
         buttonLabel: "Mlang-Kidapawan",
@@ -205,3 +206,6 @@ if (routeId && routesData[routeId]) {
      document.querySelector(".price"). textContent=selected.price;
 
 }
+const gobackBtn = document.getElementById("GobackBtn");
+
+
