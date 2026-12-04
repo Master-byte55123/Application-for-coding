@@ -196,7 +196,7 @@ if (searchInput){
 const params = new URLSearchParams(window.location.search);
 const routeId= params.get("id");
 
-if (routeId && routesData[routeId]) {
+if (routeId && routesData[routeId]) { //if statements to check and all buttons work properly and if the routeId is valid and exists in the routesData object 
     const selected = routesData[routeId];
     document.querySelector(".terminal"). textContent=selected.terminal 
     //For this query selector is used for class and u need to put period first before putting the nickname of that class
@@ -206,6 +206,6 @@ if (routeId && routesData[routeId]) {
      document.querySelector(".price"). textContent=selected.price;
 
 }
-const gobackBtn = document.getElementById("GobackBtn");
+
 
 
